@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gift For Kolija Pakhi</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Royal & Classy Serif + Refined UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --wine-dark: #220205;
+      --wine-mid: #4e080f;
+      --wine-bright: #7a101b;
+      --card-bg: rgba(24, 17, 19, 0.94);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: 'Montserrat', sans-serif;
+      color: #f8f2f2;
+      background-color: #36050a;
+      overflow-x: hidden;
+    }
+    /* Royal Display Typography */
+    .title-script {
+      font-family: 'Cinzel Decorative', 'Cinzel', serif;
+      font-style: normal;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #ffffff;
+      text-shadow:
+        0 4px 18px rgba(0, 0, 0, 0.72),
+        0 0 26px rgba(185, 28, 48, 0.38);
+      line-height: 1.05;
+    }
+
+    /* Poetic Editorial Serif */
+    .font-royal-serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* Regal Small-Caps Heading */
+    .font-royal-heading {
+      font-family: 'Cinzel', Georgia, serif;
+    }
+
+    /* Inline SVG Paper Grain / Crumple Texture Overlay */
+    .paper-texture {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.28;
+      mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 280 280' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='crumple'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='5' stitchTiles='stitch'/%3E%3CfeDiffuseLighting lighting-color='%23ffffff' surfaceScale='1.6'%3E%3CfeDistantLight azimuth='45' elevation='60'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23crumple)'/%3E%3C/svg%3E");
+    }
+
+    /* Subtle Fine Noise Overlay */
+    .fine-grain {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      opacity: 0.14;
+      mix-blend-mode: soft-light;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)'/%3E%3C/svg%3E");
+    }
+
+    /* Vignette */
+    .vignette {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 3;
+      background: radial-gradient(ellipse at center, transparent 42%, rgba(16, 1, 3, 0.72) 100%);
+    }
+
+    /* Landscape 16:9 Scrapbook Stage */
+    .collage-stage {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 1200px;
+      min-height: 620px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.5rem 0.5rem 2rem;
+    }
+
+    @media (min-width: 1024px) {
+      .collage-stage {
+        aspect-ratio: 16 / 9;
+        min-height: 640px;
+        padding: 1.75rem 2.25rem 2.25rem;
+      }
+    }
+
+    /* Retro Title Typography */
+    .title-script {
+      font-family: 'Lobster Two', 'Pacifico', cursive;
+      font-style: italic;
+      font-weight: 700;
+      color: #ffffff;
+      text-shadow:
+        0 4px 14px rgba(0, 0, 0, 0.65),
+        0 0 22px rgba(139, 20, 32, 0.35);
+      line-height: 0.94;
+    }
+
+    /* Left Playlist Card */
+    .collage-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow:
+        0 24px 55px rgba(0, 0, 0, 0.72),
+        0 4px 16px rgba(0, 0, 0, 0.5),
+        0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+
+    .card-left-tilt {
+      transform: rotate(-2.5deg);
+    }
+    .card-left-tilt:hover {
+      transform: rotate(-1deg) translateY(-4px);
+      box-shadow:
+        0 30px 65px rgba(0, 0, 0, 0.8),
+        0 0 24px rgba(185, 32, 48, 0.24);
+    }
+
+    /* Right Emphasized "OUR SONG" Card */
+    .our-song-card {
+      background: radial-gradient(circle at 50% 0%, rgba(125, 21, 33, 0.95) 0%, rgba(52, 8, 14, 0.96) 52%, rgba(22, 5, 8, 0.97) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(251, 113, 133, 0.58);
+      box-shadow:
+        0 26px 60px rgba(0, 0, 0, 0.78),
+        0 0 34px rgba(225, 29, 72, 0.28),
+        0 0 0 1px rgba(255, 228, 230, 0.14) inset;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .card-right-tilt {
+      transform: rotate(2.5deg);
+    }
+    .card-right-tilt:hover {
+      transform: rotate(1deg) translateY(-5px) scale(1.015);
+      border-color: rgba(253, 164, 175, 0.9);
+      box-shadow:
+        0 32px 70px rgba(0, 0, 0, 0.85),
+        0 0 42px rgba(244, 63, 94, 0.42),
+        0 0 0 1px rgba(255, 228, 230, 0.24) inset;
+    }
+
+    @media (max-width: 1023px) {
+      .card-left-tilt {
+        transform: rotate(-1deg);
+      }
+      .card-right-tilt {
+        transform: rotate(1deg);
+      }
+    }
+
+    /* Custom Slim Rose-Tinted Scrollbar */
+    .tracklist-scroll::-webkit-scrollbar {
+      width: 4px;
+    }
+    .tracklist-scroll::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 999px;
+    }
+    .tracklist-scroll::-webkit-scrollbar-thumb {
+      background: rgba(205, 58, 73, 0.6);
+      border-radius: 999px;
+    }
+    .tracklist-scroll::-webkit-scrollbar-thumb:hover {
+      background: rgba(235, 80, 96, 0.9);
+    }
+
+    /* Track Row Hover & Active State */
+    .track-row {
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+    .track-row:hover {
+      background-color: rgba(155, 24, 38, 0.28);
+    }
+    .track-row.active {
+      background-color: rgba(175, 28, 44, 0.38);
+      box-shadow: inset 2px 0 0 #fb7185;
+    }
+
+    /* Animations */
+    @keyframes spinVinyl {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .vinyl-spin {
+      animation: spinVinyl 16s linear infinite;
+    }
+
+    @keyframes eqBounce {
+      0%, 100% { height: 22%; }
+      50% { height: 96%; }
+    }
+    .eq-bar {
+      width: 3px;
+      height: 28%;
+      background: linear-gradient(to top, #be123c, #fda4af);
+      border-radius: 999px;
+      animation: eqBounce 1.1s ease-in-out infinite;
+    }
+    .eq-bar.paused {
+      animation-play-state: paused;
+      height: 28%;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 12px rgba(251, 113, 133, 0.42); }
+      50% { box-shadow: 0 0 24px rgba(251, 113, 133, 0.8); }
+    }
+    .glow-badge {
+      animation: pulseGlow 2.8s ease-in-out infinite;
+    }
+
+    /* Sticker Hover Lift */
+    .sticker-hover {
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+    .sticker-hover:hover {
+      transform: scale(1.06) rotate(0deg);
+      filter: drop-shadow(0 16px 24px rgba(0, 0, 0, 0.72));
+    }
+  </style>
+</head>
+<body class="burgundy-canvas">
+
+  <!-- Background Textures -->
+  <div class="paper-texture"></div>
+  <div class="fine-grain"></div>
+  <div class="vignette"></div>
+
+  <!-- Decorative Scrapbook Elements Layer -->
+  <div class="fixed inset-0 pointer-events-none z-[4] overflow-hidden">
+
+    <!-- 1. TOP-LEFT: White Wired Earbuds Draped Down -->
+    <svg class="absolute -top-6 -left-2 sm:left-4 w-32 sm:w-48 h-48 sm:h-64 opacity-95 drop-shadow-[0_14px_22px_rgba(0,0,0,0.65)]" viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M22 -12 C32 38, 72 64, 52 98 C35 128, 8 92, 34 62 C64 28, 108 55, 104 128" stroke="#f7f1f1" stroke-width="3.6" stroke-linecap="round" />
+      <path d="M46 -10 C55 48, 88 86, 80 156" stroke="#ede5e5" stroke-width="3.4" stroke-linecap="round" />
+      <g transform="translate(64, 152) rotate(-22)">
+        <rect x="6" y="18" width="10.5" height="32" rx="5.25" fill="#f5efef" />
+        <ellipse cx="14" cy="14" rx="14" ry="12" fill="#ffffff" />
+        <ellipse cx="22.5" cy="14" rx="3.8" ry="6.2" fill="#2c1d1f" />
+      </g>
+      <g transform="translate(106, 126) rotate(18)">
+        <rect x="8" y="18" width="10.5" height="32" rx="5.25" fill="#ece4e4" />
+        <ellipse cx="11" cy="14" rx="14" ry="12" fill="#faf5f5" />
+        <ellipse cx="2.5" cy="14" rx="3.8" ry="6.2" fill="#2c1d1f" />
+      </g>
+    </svg>
+
+    <!-- 2. TOP-RIGHT: Vintage Dark Burgundy Cassette Tape (~12deg) + Two Heart Stickers -->
+    <div class="hidden sm:block absolute top-4 right-2 md:right-8" style="transform: rotate(12deg);">
+      <svg class="w-40 md:w-56 h-auto drop-shadow-[0_18px_30px_rgba(0,0,0,0.72)]" viewBox="0 0 240 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="6" y="6" width="228" height="144" rx="12" fill="#4f0a11" stroke="#f5e6e8" stroke-opacity="0.28" stroke-width="2" />
+        <rect x="18" y="18" width="204" height="88" rx="6" fill="#70111b" stroke="#f2d5d8" stroke-opacity="0.35" stroke-width="1.2" />
+        <rect x="26" y="24" width="188" height="18" rx="3" fill="#47070e" />
+        <text x="34" y="37" fill="#fce8ea" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="600" font-size="12" letter-spacing="0.8">our love soundtrack</text>
+        <rect x="44" y="50" width="152" height="44" rx="7" fill="#1d080a" stroke="#f5e6e8" stroke-opacity="0.25" stroke-width="1" />
+        <circle cx="80" cy="72" r="15" fill="#e9dcd8" />
+        <circle cx="80" cy="72" r="7" fill="#1d080a" />
+        <circle cx="80" cy="72" r="11" stroke="#8a7470" stroke-width="1.5" stroke-dasharray="3 3" />
+        <circle cx="160" cy="72" r="15" fill="#e9dcd8" />
+        <circle cx="160" cy="72" r="7" fill="#1d080a" />
+        <circle cx="160" cy="72" r="11" stroke="#8a7470" stroke-width="1.5" stroke-dasharray="3 3" />
+        <rect x="96" y="65" width="48" height="14" rx="2" fill="#3a161a" />
+        <path d="M40 150 L54 118 L186 118 L200 150 Z" fill="#2e0408" stroke="#f5e6e8" stroke-opacity="0.2" stroke-width="1" />
+        <circle cx="74" cy="134" r="4.5" fill="#120204" />
+        <circle cx="166" cy="134" r="4.5" fill="#120204" />
+        <circle cx="120" cy="132" r="4" fill="#120204" />
+        <circle cx="16" cy="16" r="2.5" fill="#f5e6e8" fill-opacity="0.45" />
+        <circle cx="224" cy="16" r="2.5" fill="#f5e6e8" fill-opacity="0.45" />
+        <circle cx="16" cy="140" r="2.5" fill="#f5e6e8" fill-opacity="0.45" />
+        <circle cx="224" cy="140" r="2.5" fill="#f5e6e8" fill-opacity="0.45" />
+      </svg>
+
+      <svg class="absolute -bottom-6 -right-3 w-12 h-12 drop-shadow-lg" style="transform: rotate(-12deg);" viewBox="0 0 40 40" fill="none">
+        <path d="M20 34 C20 34 6 24.5 6 14.5 C6 9.8 9.8 6.5 14.2 6.5 C16.9 6.5 19.2 8 20 10.2 C20.8 8 23.1 6.5 25.8 6.5 C30.2 6.5 34 9.8 34 14.5 C34 24.5 20 34 20 34 Z" fill="#8f1421" stroke="#fff7f7" stroke-width="2.6" stroke-linejoin="round" />
+      </svg>
+      <svg class="absolute -bottom-2 right-7 w-7 h-7 drop-shadow-md" style="transform: rotate(15deg);" viewBox="0 0 40 40" fill="none">
+        <path d="M20 34 C20 34 6 24.5 6 14.5 C6 9.8 9.8 6.5 14.2 6.5 C16.9 6.5 19.2 8 20 10.2 C20.8 8 23.1 6.5 25.8 6.5 C30.2 6.5 34 9.8 34 14.5 C34 24.5 20 34 20 34 Z" fill="#b31b2b" stroke="#fff7f7" stroke-width="3" stroke-linejoin="round" />
+      </svg>
+    </div>
+
+    <!-- 3. BOTTOM-LEFT: Glossy Black Vinyl Record + Cream/Tan Stitched Star Patch Sticker -->
+    <div class="absolute -bottom-24 -left-24 sm:-bottom-24 sm:-left-20 w-60 sm:w-72 md:w-80 h-60 sm:h-72 md:h-80">
+      <svg class="w-full h-full drop-shadow-[0_0_38px_rgba(0,0,0,0.88)] vinyl-spin" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="150" cy="150" r="147" fill="#0d0d0d" stroke="#2d2d2d" stroke-width="2" />
+        <circle cx="150" cy="150" r="132" stroke="#1f1f1f" stroke-width="1.5" />
+        <circle cx="150" cy="150" r="116" stroke="#242424" stroke-width="1.5" />
+        <circle cx="150" cy="150" r="100" stroke="#1b1b1b" stroke-width="1.5" />
+        <circle cx="150" cy="150" r="84" stroke="#222222" stroke-width="1.5" />
+        <circle cx="150" cy="150" r="68" stroke="#1c1c1c" stroke-width="1.5" />
+        <path d="M150 3 A147 147 0 0 1 297 150 L150 150 Z" fill="url(#vGloss)" opacity="0.18" />
+        <path d="M150 297 A147 147 0 0 1 3 150 L150 150 Z" fill="url(#vGloss)" opacity="0.13" />
+        <circle cx="150" cy="150" r="50" fill="#7c111d" stroke="#f5dfe1" stroke-opacity="0.35" stroke-width="1.5" />
+        <circle cx="150" cy="150" r="40" stroke="#f5dfe1" stroke-opacity="0.25" stroke-dasharray="3 3" />
+        <text x="150" y="130" text-anchor="middle" fill="#fdebed" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="600" font-size="11.5" letter-spacing="0.6">our soundtrack</text>
+        <text x="150" y="176" text-anchor="middle" fill="#f5cbd0" font-family="Montserrat, sans-serif" font-size="6.5" letter-spacing="2.2">33 RPM • LP</text>
+        <circle cx="150" cy="150" r="7" fill="#170204" />
+        <defs>
+          <linearGradient id="vGloss" x1="0" y1="0" x2="300" y2="300" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FFFFFF" />
+            <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <svg class="absolute bottom-20 right-4 sm:bottom-24 sm:right-2 w-16 h-16 sm:w-20 sm:h-20 drop-shadow-[0_10px_18px_rgba(0,0,0,0.7)]" style="transform: rotate(14deg);" viewBox="0 0 80 80" fill="none">
+        <path d="M40 6 L49.5 26.5 L72 29.2 L55.4 44.8 L59.8 67 L40 56.2 L20.2 67 L24.6 44.8 L8 29.2 L30.5 26.5 Z" fill="#efe2d0" stroke="#d8c3a8" stroke-width="2" stroke-linejoin="round" />
+        <path d="M40 13 L47.2 29 L64.5 31.1 L51.7 43 L55 60 L40 51.6 L25 60 L28.3 43 L15.5 31.1 L32.8 29 Z" stroke="#9e625c" stroke-width="1.8" stroke-dasharray="4 3" stroke-linejoin="round" />
+      </svg>
+    </div>
+
+    <!-- 4. BOTTOM-CENTER: Transparent Clear-Plastic Cassette Tape (~-6deg) -->
+    <div class="hidden md:block absolute -bottom-10 left-1/2 opacity-85" style="transform: translateX(-50%) rotate(-6deg);">
+      <svg class="w-56 lg:w-64 h-auto drop-shadow-[0_18px_32px_rgba(0,0,0,0.75)]" viewBox="0 0 240 154" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="4" y="4" width="232" height="146" rx="12" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.48)" stroke-width="2" />
+        <rect x="18" y="18" width="204" height="88" rx="6" fill="rgba(45,6,11,0.42)" stroke="rgba(255,255,255,0.28)" stroke-width="1.2" />
+        <circle cx="78" cy="62" r="24" fill="#3a070d" stroke="rgba(255,255,255,0.45)" stroke-width="1.5" />
+        <circle cx="78" cy="62" r="10" fill="rgba(255,255,255,0.22)" />
+        <circle cx="78" cy="62" r="5" fill="#180204" />
+        <circle cx="162" cy="62" r="24" fill="#3a070d" stroke="rgba(255,255,255,0.45)" stroke-width="1.5" />
+        <circle cx="162" cy="62" r="10" fill="rgba(255,255,255,0.22)" />
+        <circle cx="162" cy="62" r="5" fill="#180204" />
+        <rect x="102" y="54" width="36" height="16" rx="3" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.3)" />
+        <path d="M40 150 L54 116 L186 116 L200 150 Z" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.35)" stroke-width="1.2" />
+        <circle cx="74" cy="134" r="4" fill="rgba(255,255,255,0.35)" />
+        <circle cx="166" cy="134" r="4" fill="rgba(255,255,255,0.35)" />
+      </svg>
+    </div>
+
+  </div>
+
+  <!-- Main 16:9 Scrapbook Collage Stage -->
+  <main class="collage-stage">
+
+    <!-- TITLE HEADER (Top Center) -->
+    <header class="flex flex-col items-center justify-center mb-6 lg:mb-4 select-none relative">
+      <div class="relative inline-flex flex-col items-center" style="transform: rotate(-3deg);">
+        <!-- Top-Left Star Sticker -->
+        <svg class="absolute -left-11 sm:-left-14 -top-2 w-12 h-12 sm:w-14 sm:h-14 drop-shadow-[0_6px_12px_rgba(0,0,0,0.6)] sticker-hover" style="transform: rotate(-16deg);" viewBox="0 0 60 60" fill="none">
+          <path d="M30 4 L37.2 20.6 L55 22.4 L41.5 34.4 L45.3 52 L30 42.8 L14.7 52 L18.5 34.4 L5 22.4 L22.8 20.6 Z" fill="#9c1824" stroke="#ffffff" stroke-width="2.6" stroke-linejoin="round" />
+        </svg>
+
+        <div class="flex items-center">
+          <h1 class="title-script text-4xl sm:text-5xl md:text-[3.8rem] tracking-wide">
+            SOUNDTRACKS
+          </h1>
+
+          <!-- Right Heart Doodle -->
+          <svg class="w-8 h-8 sm:w-10 sm:h-10 ml-2 mt-2 text-white/95 drop-shadow-[0_4px_10px_rgba(0,0,0,0.5)]" style="transform: rotate(12deg);" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 30 C18 30 5 21.6 5 12.6 C5 8.4 8.2 5.4 12.2 5.4 C14.7 5.4 16.9 6.8 18 8.9 C19.1 6.8 21.3 5.4 23.8 5.4 C27.8 5.4 31 8.4 31 12.6 C31 21.6 18 30 18 30 Z" />
+          </svg>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CENTER STAGE: TWO CARDS -->
+    <section class="w-full grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-9 items-center my-auto px-1 sm:px-4">
+
+      <!-- FIRST CARD (LEFT / TOP): Compact Emphasized "OUR SONG" Special Card -->
+      <div class="lg:col-span-5 w-full max-w-sm mx-auto our-song-card card-left-tilt rounded-2xl p-6 sm:p-7 flex flex-col items-center justify-center text-center relative overflow-hidden">
+
+        <!-- Ambient Spotlight -->
+        <div class="absolute -top-16 left-1/2 -translate-x-1/2 w-56 h-56 rounded-full bg-rose-500/20 blur-3xl pointer-events-none"></div>
+
+        <!-- Pulsing Badge -->
+        <div class="relative z-10 inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-rose-500/20 border border-rose-300/45 text-rose-100 text-[11px] font-bold tracking-[0.22em] uppercase mb-4 glow-badge">
+          <svg class="w-3.5 h-3.5 text-rose-300" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+          <span>Special Track</span>
+        </div>
+
+        <!-- Heading -->
+        <h2 class="relative z-10 font-royal-heading text-2xl sm:text-3xl font-semibold text-rose-50 tracking-[0.18em] mb-3 drop-shadow">
+          OUR SONG
+        </h2>
+
+        <!-- Equalizer Bars -->
+        <div class="relative z-10 flex items-end gap-1 h-6 mb-5" aria-hidden="true">
+          <span class="eq-bar" style="animation-delay: 0.05s;"></span>
+          <span class="eq-bar" style="animation-delay: 0.25s;"></span>
+          <span class="eq-bar" style="animation-delay: 0.45s;"></span>
+          <span class="eq-bar" style="animation-delay: 0.15s;"></span>
+          <span class="eq-bar" style="animation-delay: 0.35s;"></span>
+          <span class="eq-bar" style="animation-delay: 0.55s;"></span>
+          <span class="eq-bar" style="animation-delay: 0.2s;"></span>
+        </div>
+
+        <!-- Clickable Song Title -->
+        <a href="https://www.youtube.com/results?search_query=Ami+Tomaro+Shonge+Bedhechi+Amaro+Pran+Shaan"
+           target="_blank" rel="noopener noreferrer"
+           class="relative z-10 font-royal-serif italic text-2xl sm:text-[26px] font-semibold text-white hover:text-rose-200 transition-colors leading-snug tracking-wide">
+          Ami Tomaro Shonge Bedhechi Amaro Pran
+        </a>
+
+        <!-- Artist Subtitle -->
+        <p class="relative z-10 text-xs sm:text-[13px] font-medium text-rose-200/90 mt-2.5 tracking-[0.22em] uppercase">
+          Shaan
+        </p>
+
+        <!-- Play on YouTube Button -->
+        <a href="https://www.youtube.com/results?search_query=Ami+Tomaro+Shonge+Bedhechi+Amaro+Pran+Shaan"
+           target="_blank" rel="noopener noreferrer"
+           class="relative z-10 mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-[#3d060b] hover:bg-rose-100 text-[11px] sm:text-xs font-semibold tracking-[0.12em] uppercase shadow-[0_10px_24px_rgba(0,0,0,0.5)] transition-all duration-200 hover:scale-105 active:scale-95">
+          <svg class="w-4 h-4 text-[#ff0000]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z" />
+          </svg>
+          <span>Play on YouTube</span>
+        </a>
+      </div>
+
+      <!-- SECOND CARD (RIGHT / BOTTOM): "GIFT FOR KOLIJA PAKHI" Playlist Card -->
+      <div class="lg:col-span-7 collage-card card-right-tilt rounded-2xl p-4 sm:p-5 flex flex-col max-h-[420px]">
+
+        <!-- Top Playlist Header -->
+        <div class="flex items-center gap-3.5 pb-3.5 border-b border-white/10">
+          <!-- Burgundy Gradient Cover Art -->
+          <div class="w-16 h-16 sm:w-[70px] sm:h-[70px] rounded-xl bg-gradient-to-br from-[#8c1522] via-[#540911] to-[#210306] border border-white/15 shadow-inner flex items-center justify-center shrink-0 relative overflow-hidden">
+            <svg class="w-8 h-8 text-rose-100/90 drop-shadow" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z" />
+            </svg>
+            <svg class="w-3.5 h-3.5 text-rose-300/80 absolute top-1.5 right-1.5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+            </svg>
+          </div>
+
+          <!-- Header Info & Mini Controls -->
+          <div class="flex-1 min-w-0">
+            <div class="flex items-start justify-between gap-2">
+              <div class="min-w-0">
+                <h2 class="font-royal-heading text-sm sm:text-base font-semibold text-white tracking-[0.1em] leading-tight truncate">GIFT FOR KOLIJA PAKHI</h2>
+                <p class="text-[11px] sm:text-xs text-rose-200/75 font-light tracking-wider mt-0.5 truncate">13 songs &bull; YouTube Playlist</p>
+              </div>
+              <span class="w-6 h-6 rounded-full bg-rose-900/60 border border-rose-300/20 flex items-center justify-center shrink-0">
+                <svg class="w-3.5 h-3.5 text-rose-200" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z" />
+                </svg>
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 mt-2">
+              <a href="https://www.youtube.com/playlist?list=PLoEI6TtfbT5kiKM_I2IvaqyETUU4fNnpZ"
+                 target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 text-[11px] font-medium text-white/90 hover:text-rose-300 transition-colors bg-white/10 hover:bg-white/15 px-2.5 py-1 rounded-full border border-white/10">
+                <span>Open Playlist</span>
+                <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+                </svg>
+              </a>
+
+              <!-- Mini Playback Controls -->
+              <div class="flex items-center gap-1.5">
+                <button id="mini-prev" type="button" title="Previous track" class="p-1.5 rounded-full text-neutral-300 hover:text-white hover:bg-white/10 transition-colors">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z" /></svg>
+                </button>
+                <button id="mini-play" type="button" title="Toggle play animation" class="w-7 h-7 rounded-full bg-white text-neutral-950 hover:bg-rose-100 flex items-center justify-center shadow transition-transform active:scale-95">
+                  <svg id="mini-play-icon" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zm8 0h4v14h-4z" /></svg>
+                </button>
+                <button id="mini-next" type="button" title="Next track" class="p-1.5 rounded-full text-neutral-300 hover:text-white hover:bg-white/10 transition-colors">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M16 18h2V6h-2zM6 18l8.5-6L6 6z" /></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scrollable Tracklist (13 Songs) -->
+        <div id="tracklist" class="tracklist-scroll flex-1 overflow-y-auto mt-2.5 pr-1 space-y-1">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+
+    </section>
+
+    <!-- BOTTOM-RIGHT NAVIGATION PILL -->
+    <div class="w-full flex justify-center lg:justify-end mt-7 lg:mt-4 relative z-20">
+      <button id="next-track-pill" type="button"
+              class="px-5 py-2 rounded-full bg-[#4e0b12]/70 hover:bg-[#7d121e]/85 backdrop-blur-md border border-white/85 text-white text-xs sm:text-sm font-medium tracking-wide shadow-[0_10px_24px_rgba(0,0,0,0.5)] transition-all duration-200 hover:scale-105 active:scale-95 flex items-center gap-1.5">
+        <span>Next track</span>
+        <span class="text-sm leading-none">&raquo;</span>
+      </button>
+    </div>
+
+  </main>
+
+  <script>
+    // Complete 13-song playlist
+    const tracks = [
+      { title: "Better in the Dark", artist: "Jordana & TV Girl", duration: "3:18", url: "https://www.youtube.com/watch?v=pqZOj9O8bxc" },
+      { title: "Raanjhanaa (Full Album / Soundtrack Playlist)", artist: "A.R. Rahman", duration: "Playlist", url: "https://www.youtube.com/playlist?list=PLoEI6TtfbT5kiKM_I2IvaqyETUU4fNnpZ" },
+      { title: "Hum Mar Jayenge", artist: "Arijit Singh & Tulsi Kumar", duration: "5:06", url: "https://www.youtube.com/watch?v=krJsyb_yf7A" },
+      { title: "Rang Jo Lagyo", artist: "Atif Aslam & Shreya Ghoshal", duration: "4:56", url: "https://www.youtube.com/watch?v=LlI1IkgP6BQ" },
+      { title: "nothing", artist: "Steve Lacy", duration: "2:44", url: "https://www.youtube.com/watch?v=PbD5tyvPycw" },
+      { title: "Apocalypse", artist: "Cigarettes After Sex", duration: "4:50", url: "https://www.youtube.com/watch?v=UnbnPsVZGJ4" },
+      { title: "Hot in NY", artist: "Malcolm Todd", duration: "2:52", url: "https://www.youtube.com/watch?v=QVMSuIUtstI" },
+      { title: "Love Buzz", artist: "Nirvana", duration: "3:35", url: "https://www.youtube.com/watch?v=Xm0qjrceeYE" },
+      { title: "All Apologies", artist: "Nirvana", duration: "3:51", url: "https://www.youtube.com/watch?v=aWmkuH1k7uA" },
+      { title: "The End of the World", artist: "Skeeter Davis", duration: "2:36", url: "https://www.youtube.com/watch?v=ocFKaN_xvfc" },
+      { title: "Tough Luck", artist: "Laufey", duration: "3:12", url: "https://www.youtube.com/watch?v=9q71ywEqJjA" },
+      { title: "Banarasiya", artist: "Shreya Ghoshal", duration: "4:43", url: "https://www.youtube.com/watch?v=hqaOn_Vugeo" },
+      { title: "Lover, You Should've Come Over", artist: "Jeff Buckley", duration: "6:44", url: "https://www.youtube.com/watch?v=HxfE6PJmGS8" }
+    ];
+
+    let activeIndex = 0;
+    let isPlayingAnim = true;
+    const favorites = new Set([0, 5]);
+
+    const tracklistEl = document.getElementById('tracklist');
+    const miniPlayBtn = document.getElementById('mini-play');
+    const miniPlayIcon = document.getElementById('mini-play-icon');
+    const eqBars = document.querySelectorAll('.eq-bar');
+
+    function syncVisualizer() {
+      eqBars.forEach((bar) => {
+        if (isPlayingAnim) {
+          bar.classList.remove('paused');
+        } else {
+          bar.classList.add('paused');
+        }
+      });
+
+      miniPlayIcon.innerHTML = isPlayingAnim
+        ? '<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>'
+        : '<path d="M8 5v14l11-7z"/>';
+    }
+
+    function selectTrack(index) {
+      activeIndex = (index + tracks.length) % tracks.length;
+      renderTracklist();
+    }
+
+    function renderTracklist() {
+      tracklistEl.innerHTML = '';
+
+      tracks.forEach((track, idx) => {
+        const isActive = idx === activeIndex;
+        const isLiked = favorites.has(idx);
+
+        const row = document.createElement('div');
+        row.className = `track-row flex items-center justify-between gap-2.5 px-2.5 py-2 rounded-lg cursor-pointer ${
+          isActive ? 'active' : 'hover:bg-white/5'
+        }`;
+
+        row.innerHTML = `
+          <div class="flex items-center gap-2.5 min-w-0 flex-1">
+            <span class="w-5 text-center text-[11px] font-semibold shrink-0 ${isActive ? 'text-rose-300' : 'text-neutral-500'}">
+              ${isActive ? '&#9654;' : String(idx + 1).padStart(2, '0')}
+            </span>
+            <div class="min-w-0 flex-1">
+              <a href="${track.url}" target="_blank" rel="noopener noreferrer"
+                 class="block font-royal-serif text-[16px] sm:text-[17px] font-semibold tracking-wide ${isActive ? 'text-white' : 'text-neutral-100'} hover:text-rose-300 transition-colors truncate"
+                 title="Open ${track.title} on YouTube">
+                ${track.title}
+              </a>
+              <p class="text-[10px] sm:text-[10.5px] font-light tracking-[0.06em] text-neutral-400 truncate">${track.artist}</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="hidden sm:inline text-[10.5px] text-neutral-400 font-medium">${track.duration}</span>
+            <button type="button" data-like="${idx}"
+                    class="p-1 rounded-full hover:bg-white/10 transition-colors ${isLiked ? 'text-rose-400' : 'text-neutral-500 hover:text-rose-300'}"
+                    title="${isLiked ? 'Remove favorite' : 'Favorite'}">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="${isLiked ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+              </svg>
+            </button>
+          </div>
+        `;
+
+        row.querySelector(`[data-like="${idx}"]`).addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (favorites.has(idx)) {
+            favorites.delete(idx);
+          } else {
+            favorites.add(idx);
+          }
+          renderTracklist();
+        });
+
+        row.addEventListener('click', (e) => {
+          if (!e.target.closest('a') && !e.target.closest('button')) {
+            selectTrack(idx);
+          }
+        });
+
+        tracklistEl.appendChild(row);
+      });
+    }
+
+    document.getElementById('next-track-pill').addEventListener('click', () => selectTrack(activeIndex + 1));
+    document.getElementById('mini-next').addEventListener('click', () => selectTrack(activeIndex + 1));
+    document.getElementById('mini-prev').addEventListener('click', () => selectTrack(activeIndex - 1));
+    miniPlayBtn.addEventListener('click', () => {
+      isPlayingAnim = !isPlayingAnim;
+      syncVisualizer();
+    });
+
+    // Initialize
+    syncVisualizer();
+    selectTrack(0);
+  </script>
+</body>
+</html>
